@@ -1,0 +1,23 @@
+version = 0.1
+
+[staging]
+[staging.deploy]
+[staging.deploy.parameters]
+stack_name = "todo-list-aws-staging"
+resolve_s3 = true
+no_confirm_changeset = true
+no_fail_on_empty_changeset = true
+parameter_overrides = "Stage=staging"
+region = "us-east-1"
+capabilities = "CAPABILITY_IAM"
+
+[production]
+[production.deploy]
+[production.deploy.parameters]
+stack_name = "todo-list-aws-production"
+resolve_s3 = true
+no_confirm_changeset = true
+no_fail_on_empty_changeset = true
+parameter_overrides = "Stage=production"
+region = "us-east-1"
+capabilities = "CAPABILITY_IAM"
